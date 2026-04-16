@@ -3,201 +3,190 @@
 <html class="light" lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>STATE TERMINAL - REGISTRATION</title>
+<title>TERMINAL_CORE | REGISTER</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;700;900&amp;family=Inter:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;700;900&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-        tailwind.config = {
-          darkMode: "class",
-          theme: {
-            extend: {
-              "colors": {
-                "error": "#ba1a1a",
-                "tertiary": "#7e0000",
-                "tertiary-fixed": "#be0f07",
-                "on-tertiary-fixed-variant": "#ffdad4",
-                "surface": "#f9f9f9",
-                "secondary-container": "#d4d4d4",
-                "on-secondary-fixed-variant": "#3b3b3b",
-                "primary": "#000000",
-                "outline-variant": "#c6c6c6",
-                "inverse-primary": "#ffb4a8",
-                "on-tertiary-fixed": "#ffffff",
-                "surface-variant": "#e2e2e2",
-                "on-background": "#1b1b1b",
-                "primary-fixed-dim": "#930000",
-                "outline": "#777777",
-                "on-surface": "#1b1b1b",
-                "on-secondary": "#ffffff",
-                "on-error": "#ffffff",
-                "surface-container-low": "#f3f3f3",
-                "on-secondary-container": "#1b1b1b",
-                "surface-tint": "#be0f07",
-                "error-container": "#ffdad6",
-                "primary-fixed": "#be0f07",
-                "inverse-surface": "#303030",
-                "on-primary-fixed-variant": "#ffdad4",
-                "surface-dim": "#dadada",
-                "on-tertiary-container": "#ffffff",
-                "on-error-container": "#410002",
-                "on-primary-fixed": "#ffffff",
-                "secondary": "#5e5e5e",
-                "on-secondary-fixed": "#1b1b1b",
-                "on-primary": "#ffdad4",
-                "background": "#f9f9f9",
-                "surface-container": "#eeeeee",
-                "surface-container-high": "#e8e8e8",
-                "primary-container": "#7e0000",
-                "tertiary-fixed-dim": "#930000",
-                "surface-container-highest": "#e2e2e2",
-                "secondary-fixed": "#c6c6c6",
-                "on-primary-container": "#ffffff",
-                "on-surface-variant": "#474747",
-                "inverse-on-surface": "#f1f1f1",
-                "on-tertiary": "#ffdad4",
-                "tertiary-container": "#df2d1e",
-                "secondary-fixed-dim": "#ababab",
-                "surface-bright": "#f9f9f9",
-                "surface-container-lowest": "#ffffff"
-              },
-              "borderRadius": {
-                "DEFAULT": "0px",
-                "lg": "0px",
-                "xl": "0px",
-                "full": "9999px"
-              },
-              "fontFamily": {
-                "headline": ["Space Grotesk"],
-                "body": ["Inter"],
-                "label": ["Space Grotesk"]
-              }
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary": "#ffdad4",
+                    "error-container": "#ffdad6",
+                    "outline": "#777777",
+                    "background": "#f9f9f9",
+                    "inverse-on-surface": "#f1f1f1",
+                    "on-surface-variant": "#474747",
+                    "on-tertiary": "#e2e2e2",
+                    "inverse-primary": "#ffb4a8",
+                    "surface-bright": "#f9f9f9",
+                    "on-secondary-container": "#1b1b1b",
+                    "tertiary-container": "#737575",
+                    "surface-variant": "#e2e2e2",
+                    "tertiary": "#3a3c3c",
+                    "on-tertiary-fixed-variant": "#e2e2e2",
+                    "on-background": "#1b1b1b",
+                    "secondary": "#5e5e5e",
+                    "on-secondary-fixed": "#1b1b1b",
+                    "surface": "#f9f9f9",
+                    "primary-fixed": "#c00100",
+                    "error": "#ba1a1a",
+                    "on-surface": "#1b1b1b",
+                    "tertiary-fixed": "#5d5f5f",
+                    "on-secondary-fixed-variant": "#3b3b3b",
+                    "on-error": "#ffffff",
+                    "surface-tint": "#c00100",
+                    "secondary-fixed-dim": "#ababab",
+                    "on-error-container": "#410002",
+                    "surface-container-low": "#f3f3f3",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-fixed": "#ffffff",
+                    "on-primary-fixed": "#ffffff",
+                    "secondary-fixed": "#c6c6c6",
+                    "secondary-container": "#d4d4d4",
+                    "surface-container-highest": "#e2e2e2",
+                    "primary-container": "#7e0100",
+                    "surface-dim": "#dadada",
+                    "tertiary-fixed-dim": "#454747",
+                    "on-primary-container": "#ffffff",
+                    "surface-container": "#eeeeee",
+                    "on-tertiary-container": "#ffffff",
+                    "primary-fixed-dim": "#930100",
+                    "surface-container-high": "#e8e8e8",
+                    "primary": "#000000",
+                    "inverse-surface": "#303030",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed-variant": "#ffdad4",
+                    "outline-variant": "#c6c6c6"
             },
+            "borderRadius": {
+                    "DEFAULT": "0rem",
+                    "lg": "0rem",
+                    "xl": "0rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Space Grotesk"],
+                    "label": ["Space Grotesk"]
+            }
           },
-        }
+        },
+      }
     </script>
 <style>
+        body { font-family: 'Space Grotesk', sans-serif; }
         .material-symbols-outlined {
             font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
         }
-        body { font-family: 'Inter', sans-serif; }
-        h1, h2, h3, button, label, .nav-item { font-family: 'Space Grotesk', sans-serif; }
-        ::-webkit-scrollbar { width: 8px; }
-        ::-webkit-scrollbar-track { background: #f9f9f9; }
-        ::-webkit-scrollbar-thumb { background: #000000; }
+        input:focus {
+            outline: none;
+            border-width: 4px !important;
+        }
+        button:active {
+            transform: translate(2px, 2px);
+        }
     </style>
 </head>
-<body class="bg-background text-on-background min-h-screen flex flex-col">
-<!-- TopNavBar -->
-<header class="fixed top-0 w-full border-b-4 border-black bg-stone-50 z-50 flex justify-between items-center h-16 px-6">
-<div class="flex items-center gap-4">
-<div class="text-xl font-black bg-black text-white px-4 py-1 border-4 border-black uppercase tracking-tighter font-['Space_Grotesk']">
-                STATE TERMINAL
-            </div>
-</div>
-<div class="flex items-center gap-6">
-<div class="hidden md:flex gap-8 font-['Space_Grotesk'] font-bold uppercase tracking-tighter text-black">
-<a class="hover:bg-zinc-200 transition-none px-2" href="#">RESOURCES</a>
-<a class="hover:bg-zinc-200 transition-none px-2" href="#">ARCHIVE</a>
-<a class="hover:bg-zinc-200 transition-none px-2" href="#">DIRECTIVE</a>
-</div>
+<body class="bg-background text-primary min-h-screen flex flex-col items-center justify-center p-0 m-0 overflow-x-hidden">
+<!-- TopAppBar Content Shell -->
+<header class="bg-white dark:bg-black text-black dark:text-white font-['Space_Grotesk'] font-bold tracking-tighter w-full border-b-4 border-black dark:border-white flex justify-between items-center px-6 py-4 fixed top-0 left-0 z-50">
+<div class="text-xl font-black uppercase border-2 border-black dark:border-white px-3 py-1 bg-black text-white dark:bg-white dark:text-black">
+            TERMINAL_CORE
+        </div>
 <div class="flex gap-4">
-<span class="material-symbols-outlined text-black cursor-pointer p-1 hover:bg-zinc-200" data-icon="terminal">terminal</span>
-<span class="material-symbols-outlined text-black cursor-pointer p-1 hover:bg-zinc-200" data-icon="settings">settings</span>
-</div>
+<span class="material-symbols-outlined text-black dark:text-white" data-icon="terminal">terminal</span>
+<span class="material-symbols-outlined text-black dark:text-white" data-icon="settings">settings</span>
 </div>
 </header>
-<main class="flex-grow flex items-center justify-center pt-24 pb-12 px-4 bg-[radial-gradient(#e2e2e2_1px,transparent_1px)] [background-size:20px_20px]">
-<div class="w-full max-w-2xl bg-surface border-4 border-black p-8 md:p-12 relative overflow-hidden">
-<!-- Blueprint Detail Decal -->
-<div class="absolute top-0 right-0 p-2 border-l-4 border-b-4 border-black font-['Space_Grotesk'] text-[10px] font-bold bg-white z-10">
-                FORM_ID: 104-B_REG
-            </div>
+<!-- Main Registration Canvas -->
+<main class="w-full max-w-2xl px-6 pt-24 pb-12">
 <div class="mb-12">
-<h1 class="text-5xl md:text-6xl font-black uppercase tracking-tighter leading-none mb-2">CITIZEN_ENROLLMENT</h1>
-<p class="text-sm font-bold uppercase tracking-widest text-zinc-600 bg-surface-container-high inline-block px-2">PHASE_01: MANDATORY_DATA_INPUT</p>
+<h1 class="text-[3.5rem] font-black tracking-[-0.02em] leading-tight uppercase">REGISTRATION</h1>
+<p class="font-bold text-lg uppercase tracking-widest text-primary-fixed">ACCESS_LEVEL: RESTRICTED</p>
 </div>
-<form class="space-y-10">
-<!-- Section 1: Identity -->
-<div class="space-y-6">
-<div class="relative group">
-<label class="absolute -top-3 left-4 bg-white px-2 text-xs font-bold uppercase tracking-widest z-10 border-x-4 border-black">CITIZEN_ID</label>
-<input class="w-full h-16 border-4 border-black bg-surface-container-lowest px-6 text-xl font-bold font-['Space_Grotesk'] focus:ring-0 focus:border-tertiary outline-none placeholder:opacity-20 uppercase tracking-widest" placeholder="000-00000-X" type="text"/>
+<form class="space-y-0">
+<!-- Username/Password Cluster -->
+<div class="grid grid-cols-1 border-t-4 border-l-4 border-r-4 border-black">
+<div class="p-0 border-b-2 border-black">
+<label class="block text-[0.75rem] font-bold px-4 pt-2 uppercase">USERNAME</label>
+<input class="w-full px-4 pb-4 pt-1 bg-transparent border-none text-xl font-bold focus:ring-0" placeholder="ROOT_USER" type="text"/>
 </div>
-<div class="relative group">
-<label class="absolute -top-3 left-4 bg-white px-2 text-xs font-bold uppercase tracking-widest z-10 border-x-4 border-black">PASSWORD</label>
-<input class="w-full h-16 border-4 border-black bg-surface-container-lowest px-6 text-xl font-bold font-['Space_Grotesk'] focus:ring-0 focus:border-tertiary outline-none placeholder:opacity-20" placeholder="••••••••••••" type="password"/>
+<div class="p-0 border-b-4 border-black">
+<label class="block text-[0.75rem] font-bold px-4 pt-2 uppercase">PASSWORD</label>
+<input class="w-full px-4 pb-4 pt-1 bg-transparent border-none text-xl font-bold focus:ring-0" placeholder="••••••••" type="password"/>
 </div>
 </div>
-<!-- Section 2: Tribute Details -->
-<div class="pt-6 border-t-4 border-black">
-<h2 class="text-2xl font-black uppercase tracking-tighter mb-6 flex items-center gap-2">
-<span class="material-symbols-outlined" data-icon="payments">payments</span>
-                        TRIBUTE DETAILS
-                    </h2>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-<div class="relative md:col-span-2">
-<label class="absolute -top-3 left-4 bg-white px-2 text-xs font-bold uppercase tracking-widest z-10 border-x-4 border-black">CARD_NUMBER</label>
-<input class="w-full h-16 border-4 border-black bg-surface-container-lowest px-6 text-xl font-bold font-['Space_Grotesk'] focus:ring-0 focus:border-tertiary outline-none tracking-widest" placeholder="XXXX XXXX XXXX XXXX" type="text"/>
+<!-- Financial Data Cluster -->
+<div class="mt-8 border-t-4 border-l-4 border-r-4 border-black bg-surface-container">
+<div class="bg-primary text-white px-4 py-1 text-[0.75rem] font-bold tracking-widest uppercase">FINANCIAL_DIRECTIVE</div>
+<div class="p-0 border-b-2 border-black">
+<label class="block text-[0.75rem] font-bold px-4 pt-2 uppercase">CREDIT_CARD</label>
+<input class="w-full px-4 pb-4 pt-1 bg-transparent border-none text-xl font-bold focus:ring-0" placeholder="0000 0000 0000 0000" type="text"/>
 </div>
-<div class="relative">
-<label class="absolute -top-3 left-4 bg-white px-2 text-xs font-bold uppercase tracking-widest z-10 border-x-4 border-black">EXP_DATE</label>
-<input class="w-full h-16 border-4 border-black bg-surface-container-lowest px-6 text-xl font-bold font-['Space_Grotesk'] focus:ring-0 focus:border-tertiary outline-none uppercase tracking-widest" placeholder="MM/YY" type="text"/>
+<div class="grid grid-cols-2 border-b-4 border-black">
+<div class="p-0 border-r-2 border-black">
+<label class="block text-[0.75rem] font-bold px-4 pt-2 uppercase">EXPIRY</label>
+<input class="w-full px-4 pb-4 pt-1 bg-transparent border-none text-xl font-bold focus:ring-0" placeholder="MM/YY" type="text"/>
 </div>
-<div class="relative">
-<label class="absolute -top-3 left-4 bg-white px-2 text-xs font-bold uppercase tracking-widest z-10 border-x-4 border-black">SEC_CODE</label>
-<input class="w-full h-16 border-4 border-black bg-surface-container-lowest px-6 text-xl font-bold font-['Space_Grotesk'] focus:ring-0 focus:border-tertiary outline-none uppercase tracking-widest" placeholder="XXX" type="text"/>
+<div class="p-0">
+<label class="block text-[0.75rem] font-bold px-4 pt-2 uppercase">CVC</label>
+<input class="w-full px-4 pb-4 pt-1 bg-transparent border-none text-xl font-bold focus:ring-0" placeholder="000" type="text"/>
 </div>
 </div>
 </div>
-<!-- Section 3: Legal Compliance -->
-<div class="bg-black text-white p-6 border-4 border-black">
-<label class="flex items-start gap-4 cursor-pointer">
-<div class="relative mt-1">
-<input class="peer hidden" type="checkbox"/>
-<div class="w-8 h-8 border-4 border-white bg-black peer-checked:bg-white flex items-center justify-center transition-none">
-<span class="material-symbols-outlined text-black hidden peer-checked:block font-bold" data-icon="check">check</span>
+<!-- Legalese/Checkbox Cluster -->
+<div class="mt-8 relative group">
+<div class="absolute -right-2 -bottom-2 w-full h-full bg-black z-0"></div>
+<div class="relative z-10 bg-white border-4 border-black p-6">
+<div class="flex items-start gap-4">
+<input class="w-8 h-8 border-4 border-black text-primary-fixed focus:ring-0 rounded-none cursor-pointer mt-1" type="checkbox"/>
+<div>
+<span class="text-xl font-black leading-tight block">I AM WILLING TO LET THIS WEBSITE STEAL MY MONEY</span>
+<p class="text-[0.7rem] font-bold mt-2 opacity-60 uppercase leading-none">
+                                FINE PRINT: BY CHECKING THIS BOX, YOU AGREE TO TOTAL ASSET LIQUIDATION WITHOUT NOTICE. NO REFUNDS. NO RECOURSE. ALL TRANSACTIONS ARE FINAL AND POSSIBLY FICTITIOUS. OPERATOR_01 RESERVES THE RIGHT TO REVOKE ACCESS FOR ANY REASON OR NO REASON AT ALL.
+                            </p>
 </div>
 </div>
-<span class="text-sm font-bold uppercase tracking-widest leading-relaxed">
-                            I am willing to let this website steal my money and acknowledge that all assets are now property of the State Terminal system.
-                        </span>
-</label>
 </div>
-<!-- Submit Button -->
-<div class="pt-4">
-<button class="w-full h-20 bg-black text-on-primary border-4 border-black hover:bg-tertiary-fixed transition-none flex items-center justify-center gap-4 group" type="submit">
-<span class="text-2xl font-black uppercase tracking-widest">EXECUTE_ENROLLMENT</span>
-<span class="material-symbols-outlined text-4xl group-hover:translate-x-2 transition-transform" data-icon="arrow_forward">arrow_forward</span>
-</button>
+</div>
+<!-- Action Cluster -->
+<div class="mt-12 flex items-center justify-between">
+<div class="hidden md:block">
+<div class="text-[0.75rem] font-bold uppercase tracking-tighter">TIMESTAMP: 2023.09.24.04.11</div>
+<div class="text-[0.75rem] font-bold uppercase tracking-tighter text-primary-fixed">STATUS: WAITING_FOR_INPUT</div>
+</div>
+<button class="bg-primary text-white border-4 border-black px-12 py-4 text-2xl font-black uppercase tracking-tighter hover:bg-primary-fixed transition-none active:translate-x-1 active:translate-y-1" type="submit">
+                    EXECUTE_REGISTRATION
+                </button>
 </div>
 </form>
-<div class="mt-8 flex justify-between items-center text-[10px] font-bold uppercase tracking-[0.2em] text-zinc-400">
-<div>SYSTEM_VERSION: V.04_ALPHA</div>
-<div>SECURE_ENCRYPTION_ACTIVE</div>
-</div>
-</div>
 </main>
-<!-- Side Decoration (Industrial Blueprint aesthetic) -->
-<div class="hidden xl:block fixed left-10 top-1/2 -translate-y-1/2 rotate-90 origin-left">
-<div class="text-[10px] font-black tracking-[1em] text-zinc-300 uppercase whitespace-nowrap">
-            AUTHORIZED PERSONNEL ONLY — NO DEVIATION PERMITTED — DATA LOGGING ACTIVE
-        </div>
+<!-- Side Decoration (Rugged Brutalism) -->
+<aside class="fixed left-0 top-0 bottom-0 w-4 border-r-4 border-black bg-white z-40 hidden lg:block"></aside>
+<aside class="fixed right-0 top-0 bottom-0 w-4 border-l-4 border-black bg-white z-40 hidden lg:block"></aside>
+<!-- Bottom Metadata -->
+<footer class="w-full max-w-2xl px-6 py-8 border-t-2 border-black mt-auto">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="border-2 border-black p-2 text-center">
+<p class="text-[0.6rem] font-black uppercase">ENCRYPTION</p>
+<p class="text-[0.75rem] font-bold uppercase">AES-256</p>
 </div>
-<!-- SideNavBar (Hidden on Mobile/Login, but present as shell component as per instructions) -->
-<aside class="hidden md:flex fixed left-0 top-16 h-[calc(100vh-64px)] w-16 border-r-4 border-black bg-stone-100 flex-col items-center py-8 gap-8">
-<div class="w-10 h-10 bg-black flex items-center justify-center">
-<span class="material-symbols-outlined text-white" data-icon="grid_view">grid_view</span>
+<div class="border-2 border-black p-2 text-center bg-black text-white">
+<p class="text-[0.6rem] font-black uppercase">SESSION</p>
+<p class="text-[0.75rem] font-bold uppercase">ACTIVE</p>
 </div>
-<div class="w-10 h-10 hover:bg-red-700 hover:text-white flex items-center justify-center cursor-pointer">
-<span class="material-symbols-outlined" data-icon="inventory_2">inventory_2</span>
+<div class="border-2 border-black p-2 text-center">
+<p class="text-[0.6rem] font-black uppercase">IP_ADDR</p>
+<p class="text-[0.75rem] font-bold uppercase">127.0.0.1</p>
 </div>
-<div class="w-10 h-10 hover:bg-red-700 hover:text-white flex items-center justify-center cursor-pointer">
-<span class="material-symbols-outlined" data-icon="receipt_long">receipt_long</span>
+<div class="border-2 border-black p-2 text-center">
+<p class="text-[0.6rem] font-black uppercase">PROTOCOL</p>
+<p class="text-[0.75rem] font-bold uppercase">TCP/IP</p>
 </div>
-<div class="mt-auto w-10 h-10 hover:bg-red-700 hover:text-white flex items-center justify-center cursor-pointer">
-<span class="material-symbols-outlined" data-icon="logout">logout</span>
 </div>
-</aside>
+</footer>
 </body></html>

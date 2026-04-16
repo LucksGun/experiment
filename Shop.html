@@ -3,326 +3,371 @@
 <html class="light" lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>STATE TERMINAL - PROVISIONS</title>
+<title>TERMINAL_CORE | PROVISIONS</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700;900&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    "colors": {
-                        "error": "#ba1a1a",
-                        "tertiary": "#7e0000",
-                        "tertiary-fixed": "#be0f07",
-                        "on-tertiary-fixed-variant": "#ffdad4",
-                        "surface": "#f9f9f9",
-                        "secondary-container": "#d4d4d4",
-                        "on-secondary-fixed-variant": "#3b3b3b",
-                        "primary": "#000000",
-                        "outline-variant": "#c6c6c6",
-                        "inverse-primary": "#ffb4a8",
-                        "on-tertiary-fixed": "#ffffff",
-                        "surface-variant": "#e2e2e2",
-                        "on-background": "#1b1b1b",
-                        "primary-fixed-dim": "#930000",
-                        "outline": "#777777",
-                        "on-surface": "#1b1b1b",
-                        "on-secondary": "#ffffff",
-                        "on-error": "#ffffff",
-                        "surface-container-low": "#f3f3f3",
-                        "on-secondary-container": "#1b1b1b",
-                        "surface-tint": "#be0f07",
-                        "error-container": "#ffdad6",
-                        "primary-fixed": "#be0f07",
-                        "inverse-surface": "#303030",
-                        "on-primary-fixed-variant": "#ffdad4",
-                        "surface-dim": "#dadada",
-                        "on-tertiary-container": "#ffffff",
-                        "on-error-container": "#410002",
-                        "on-primary-fixed": "#ffffff",
-                        "secondary": "#5e5e5e",
-                        "on-secondary-fixed": "#1b1b1b",
-                        "on-primary": "#ffdad4",
-                        "background": "#f9f9f9",
-                        "surface-container": "#eeeeee",
-                        "surface-container-high": "#e8e8e8",
-                        "primary-container": "#7e0000",
-                        "tertiary-fixed-dim": "#930000",
-                        "surface-container-highest": "#e2e2e2",
-                        "secondary-fixed": "#c6c6c6",
-                        "on-primary-container": "#ffffff",
-                        "on-surface-variant": "#474747",
-                        "inverse-on-surface": "#f1f1f1",
-                        "on-tertiary": "#ffdad4",
-                        "tertiary-container": "#df2d1e",
-                        "secondary-fixed-dim": "#ababab",
-                        "surface-bright": "#f9f9f9",
-                        "surface-container-lowest": "#ffffff"
-                    },
-                    "borderRadius": {
-                        "DEFAULT": "0px",
-                        "lg": "0px",
-                        "xl": "0px",
-                        "full": "9999px"
-                    },
-                    "fontFamily": {
-                        "headline": ["Space Grotesk"],
-                        "body": ["Inter"],
-                        "label": ["Space Grotesk"]
-                    }
-                }
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary": "#ffdad4",
+                    "error-container": "#ffdad6",
+                    "outline": "#777777",
+                    "background": "#f9f9f9",
+                    "inverse-on-surface": "#f1f1f1",
+                    "on-surface-variant": "#474747",
+                    "on-tertiary": "#e2e2e2",
+                    "inverse-primary": "#ffb4a8",
+                    "surface-bright": "#f9f9f9",
+                    "on-secondary-container": "#1b1b1b",
+                    "tertiary-container": "#737575",
+                    "surface-variant": "#e2e2e2",
+                    "tertiary": "#3a3c3c",
+                    "on-tertiary-fixed-variant": "#e2e2e2",
+                    "on-background": "#1b1b1b",
+                    "secondary": "#5e5e5e",
+                    "on-secondary-fixed": "#1b1b1b",
+                    "surface": "#f9f9f9",
+                    "primary-fixed": "#c00100",
+                    "error": "#ba1a1a",
+                    "on-surface": "#1b1b1b",
+                    "tertiary-fixed": "#5d5f5f",
+                    "on-secondary-fixed-variant": "#3b3b3b",
+                    "on-error": "#ffffff",
+                    "surface-tint": "#c00100",
+                    "secondary-fixed-dim": "#ababab",
+                    "on-error-container": "#410002",
+                    "surface-container-low": "#f3f3f3",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-fixed": "#ffffff",
+                    "on-primary-fixed": "#ffffff",
+                    "secondary-fixed": "#c6c6c6",
+                    "secondary-container": "#d4d4d4",
+                    "surface-container-highest": "#e2e2e2",
+                    "primary-container": "#7e0100",
+                    "surface-dim": "#dadada",
+                    "tertiary-fixed-dim": "#454747",
+                    "on-primary-container": "#ffffff",
+                    "surface-container": "#eeeeee",
+                    "on-tertiary-container": "#ffffff",
+                    "primary-fixed-dim": "#930100",
+                    "surface-container-high": "#e8e8e8",
+                    "primary": "#000000",
+                    "inverse-surface": "#303030",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed-variant": "#ffdad4",
+                    "outline-variant": "#c6c6c6"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0px",
+                    "lg": "0px",
+                    "xl": "0px",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Space Grotesk"],
+                    "label": ["Space Grotesk"]
             }
-        }
+          },
+        },
+      }
     </script>
 <style>
         .material-symbols-outlined {
             font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
         }
         body {
-            font-family: 'Inter', sans-serif;
+            font-family: 'Space Grotesk', sans-serif;
             background-color: #f9f9f9;
         }
-        .header-anchor {
-            font-family: 'Space Grotesk', sans-serif;
+        /* Asymmetric Offset Shadow */
+        .brutal-shadow {
+            position: relative;
+        }
+        .brutal-shadow::after {
+            content: '';
+            position: absolute;
+            z-index: -1;
+            bottom: -8px;
+            right: -8px;
+            width: 100%;
+            height: 100%;
+            background: #000000;
+            border: 2px solid #000000;
+        }
+        .active-press:active {
+            transform: translate(2px, 2px);
         }
     </style>
 </head>
-<body class="bg-surface text-on-surface">
-<!-- TopNavBar -->
-<nav class="fixed top-0 w-full border-b-4 border-black dark:border-white bg-stone-50 dark:bg-zinc-950 flex justify-between items-center h-16 px-6 z-50">
-<div class="flex items-center gap-4">
-<div class="text-xl font-black bg-black text-white dark:bg-white dark:text-black px-4 py-1 border-4 border-black dark:border-white font-['Space_Grotesk'] uppercase tracking-tighter">
-                STATE TERMINAL
+<body class="bg-background text-primary selection:bg-primary-fixed selection:text-white overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="bg-white dark:bg-black text-black dark:text-white font-['Space_Grotesk'] font-bold tracking-tighter w-full border-b-4 border-black dark:border-white flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-8">
+<div class="text-xl font-black uppercase border-2 border-black dark:border-white px-3 py-1 bg-black text-white dark:bg-white dark:text-black">
+                TERMINAL_CORE
             </div>
-</div>
-<div class="hidden md:flex gap-8 font-['Space_Grotesk'] font-bold uppercase tracking-tighter">
-<a class="text-black dark:text-zinc-400 hover:bg-zinc-200 dark:hover:bg-zinc-800 transition-none" href="#">DASHBOARD</a>
-<a class="text-red-700 dark:text-red-500 underline decoration-4 underline-offset-8" href="#">PROVISIONS</a>
-<a class="text-black dark:text-zinc-400 hover:bg-zinc-200 dark:hover:bg-zinc-800 transition-none" href="#">SYSTEM LOGS</a>
-</div>
-<div class="flex gap-4">
-<span class="material-symbols-outlined text-black dark:text-white cursor-pointer">terminal</span>
-<span class="material-symbols-outlined text-black dark:text-white cursor-pointer">settings</span>
-</div>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-red-600 dark:text-red-500 underline decoration-4 text-lg" href="#">PROVISIONS</a>
+<a class="text-black dark:text-white hover:bg-red-600 hover:text-white transition-none px-2" href="#">LOGS</a>
+<a class="text-black dark:text-white hover:bg-red-600 hover:text-white transition-none px-2" href="#">SYSTEM</a>
 </nav>
-<!-- SideNavBar (Desktop Only) -->
-<aside class="hidden md:flex fixed left-0 top-16 h-[calc(100vh-64px)] w-64 border-r-4 border-black dark:border-white bg-stone-100 dark:bg-zinc-900 flex-col p-0 z-40">
-<div class="p-6 border-b-4 border-black dark:border-white">
-<h2 class="font-['Space_Grotesk'] text-sm font-bold uppercase tracking-widest text-black dark:text-white">SYSTEM CONTROL</h2>
-<p class="text-[10px] text-zinc-500 font-mono">V.04_ALPHA</p>
 </div>
-<div class="flex-grow">
-<nav class="flex flex-col">
-<a class="flex items-center gap-4 px-6 py-4 text-zinc-600 dark:text-zinc-400 font-['Space_Grotesk'] text-sm font-bold uppercase tracking-widest hover:bg-red-700 hover:text-white transition-none" href="#">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined hover:bg-red-600 hover:text-white transition-none p-1">terminal</button>
+<button class="material-symbols-outlined hover:bg-red-600 hover:text-white transition-none p-1">settings</button>
+</div>
+</header>
+<div class="flex">
+<!-- SideNavBar -->
+<aside class="hidden md:flex flex-col h-screen border-r-4 border-black dark:border-white w-64 bg-white dark:bg-black font-['Space_Grotesk'] font-bold text-lg uppercase tracking-widest shrink-0">
+<div class="p-6 border-b-2 border-black dark:border-white">
+<div class="font-black text-black dark:text-white">OPERATOR_01</div>
+<div class="text-[0.65rem] tracking-[0.3em] text-outline">ROOT_ACCESS</div>
+</div>
+<nav class="flex-1 flex flex-col">
+<a class="flex items-center gap-3 px-6 py-4 text-black dark:text-white border-l-0 hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black transition-none" href="#">
 <span class="material-symbols-outlined">grid_view</span>
                     DASHBOARD
                 </a>
-<a class="flex items-center gap-4 px-6 py-4 bg-black text-white dark:bg-white dark:text-black font-['Space_Grotesk'] text-sm font-bold uppercase tracking-widest" href="#">
-<span class="material-symbols-outlined">inventory_2</span>
-                    PROVISIONS
+<a class="flex items-center gap-3 px-6 py-4 bg-red-600 text-white dark:bg-red-700 dark:text-white border-l-8 border-black dark:border-white" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">folder_open</span>
+                    REPOSITORY
                 </a>
-<a class="flex items-center gap-4 px-6 py-4 text-zinc-600 dark:text-zinc-400 font-['Space_Grotesk'] text-sm font-bold uppercase tracking-widest hover:bg-red-700 hover:text-white transition-none" href="#">
+<a class="flex items-center gap-3 px-6 py-4 text-black dark:text-white border-l-0 hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black transition-none" href="#">
+<span class="material-symbols-outlined">lan</span>
+                    NETWORK
+                </a>
+<a class="flex items-center gap-3 px-6 py-4 text-black dark:text-white border-l-0 hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black transition-none" href="#">
 <span class="material-symbols-outlined">receipt_long</span>
-                    SYSTEM LOGS
+                    LOGS
+                </a>
+<a class="flex items-center gap-3 px-6 py-4 text-black dark:text-white border-l-0 hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black transition-none" href="#">
+<span class="material-symbols-outlined">memory</span>
+                    SYSTEM
                 </a>
 </nav>
-</div>
-<div class="mt-auto border-t-4 border-black dark:border-white">
-<a class="flex items-center gap-4 px-6 py-6 text-zinc-600 dark:text-zinc-400 font-['Space_Grotesk'] text-sm font-bold uppercase tracking-widest hover:bg-red-700 hover:text-white transition-none" href="#">
-<span class="material-symbols-outlined">logout</span>
-                LOGOUT
-            </a>
-</div>
+<div class="p-6 mt-auto border-t-2 border-black dark:border-white text-[0.7rem]">
+                STATUS: ENCRYPTED_STABLE
+            </div>
 </aside>
-<!-- Main Content -->
-<main class="pt-24 pb-12 px-6 md:pl-72 md:pr-12">
-<!-- Header Section -->
-<header class="mb-12">
-<h1 class="text-6xl md:text-8xl font-black font-headline uppercase tracking-tighter leading-none mb-4">
-                PROVISIONS <span class="text-tertiary-fixed">CATALOG</span>
-</h1>
-<div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-6">
-<p class="max-w-xl text-on-surface font-body font-semibold uppercase text-sm tracking-tight border-l-4 border-black pl-4">
-                    CENTRAL DISTRIBUTION AUTHORIZED ONLY. ALL REQUESTS ARE MONITORED BY THE STATE TERMINAL. ALLOCATION IS SUBJECT TO CREDIT AVAILABILITY AND LOYALTY RATING.
+<!-- Main Content Area -->
+<main class="flex-1 p-8 md:p-12">
+<!-- Hero / Propaganda Banner -->
+<div class="mb-12 border-4 border-black bg-white p-8 brutal-shadow">
+<div class="text-[0.75rem] font-bold uppercase tracking-[0.4em] mb-4 text-primary-fixed">Directive_004</div>
+<h1 class="text-4xl md:text-7xl font-bold uppercase tracking-tighter leading-none mb-6">
+                    MANDATORY<br/>PROVISIONS_LIST
+                </h1>
+<p class="text-lg max-w-2xl font-medium leading-relaxed">
+                    Standardized resource allocation for primary logistics. Selection of industrial-grade assets. Unauthorized requests will be logged and analyzed by OPERATOR_01.
                 </p>
-<div class="flex items-center gap-2 bg-surface-container-highest px-4 py-2 border-4 border-black">
-<span class="font-headline font-bold text-xs">STATUS:</span>
-<span class="font-headline font-bold text-xs text-tertiary-fixed">OPERATIONAL</span>
 </div>
+<!-- Provision Catalog Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-0 border-t-4 border-l-4 border-black">
+<!-- Provision Box 01 -->
+<div class="border-r-4 border-b-4 border-black p-0 bg-white">
+<div class="bg-black text-white px-4 py-2 text-sm font-bold tracking-widest uppercase">CAT_01 / STAPLE</div>
+<div class="p-6">
+<div class="mb-12">
+<h2 class="text-2xl font-black tracking-tighter mb-1">STANDARD GRAIN</h2>
+<p class="text-sm font-bold text-outline">BATCH: 229-X-LOG</p>
 </div>
-</header>
-<!-- Provisions Grid -->
-<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-0 border-4 border-black bg-black">
-<!-- Provision Card 1 -->
-<div class="bg-surface-container-lowest border-2 border-black flex flex-col group">
-<div class="relative h-64 overflow-hidden border-b-4 border-black">
-<img alt="Standard Grain" class="w-full h-full object-cover filter grayscale contrast-150 group-hover:scale-105 transition-transform duration-500" data-alt="high contrast black and white studio shot of a pile of dry wheat and grain textures on a dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMHY06yvj2WPVvbF_cjme2zZhCJmG6a6NmG4HbZRcMgEgYyYbESy3nCuFIiZKO7VW6zdf8pNa5trd1U_Mk6klZSZ2KonO0GFHsNoOSBCsSOB7ahRcfCe17vuPB4fBYkjWsuSMjVxseFH33A08-0PMBzxrK9TNsmtFS2YIEyJdVXwE6DFEmI42cUmwlG-tiXUF0OJuOkw8-9OzB2zUIMOsg1XvEdL-pwADyB30KbwKL8a8r7tqkvet228psk6OHir1j08vfQAdpX9E"/>
-<div class="absolute top-0 left-0 bg-black text-white px-3 py-1 font-headline font-bold text-xs">
-                        BATCH #902
-                    </div>
-</div>
-<div class="p-6 flex-grow">
-<h3 class="font-headline text-2xl font-black mb-2 leading-none uppercase">STANDARD GRAIN</h3>
-<p class="font-body text-xs text-on-surface-variant font-semibold mb-6 uppercase">Essential nutrient source. Fortified with state-mandated mineral additives.</p>
 <div class="flex justify-between items-end">
 <div>
-<span class="block text-[10px] font-headline font-bold text-zinc-400">COST</span>
-<span class="font-headline text-xl font-bold">12.50 <span class="text-xs">CREDITS</span></span>
+<div class="text-[0.65rem] font-black uppercase tracking-widest">COST</div>
+<div class="text-2xl font-bold">12.00 CREDITS</div>
 </div>
-<button class="bg-primary text-on-primary px-4 py-2 font-headline font-bold text-sm tracking-widest hover:bg-tertiary-fixed transition-colors">
-                            REQUEST
-                        </button>
+<button class="bg-white border-2 border-black px-6 py-2 text-primary-fixed font-black uppercase tracking-tighter active-press hover:bg-black hover:text-white transition-none">
+                                REQUEST
+                            </button>
 </div>
 </div>
 </div>
-<!-- Provision Card 2 -->
-<div class="bg-surface-container-lowest border-2 border-black flex flex-col group">
-<div class="relative h-64 overflow-hidden border-b-4 border-black">
-<img alt="Industrial Lubricant" class="w-full h-full object-cover filter grayscale contrast-150 group-hover:scale-105 transition-transform duration-500" data-alt="viscous dark oil dripping from a metallic nozzle high contrast black and white industrial aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA19fmnB04y9er93F5u5v_IBirP1VHBzFmTgXCg56r-M1MKupcHO3Gf47Avid4er2eNWHcWkVs172dXoN6vvSn9_ltllCqkcTZA5d9yxUl1aXZQ1Icmf-7smmFb_eP9nwVNDnWHwMJtPoGGpslZ676LPZfj8SYhIaADdz2bT5gf8EvG9UkZbr9LbGcyLtwPVqP8-m-wvrm4Ztn10_shLDbnhS-775TGY6KzGr4zE83HCY_P5cNdvV0-Cxa_sKKlxUC_-GoL98YPlLI"/>
-<div class="absolute top-0 left-0 bg-black text-white px-3 py-1 font-headline font-bold text-xs">
-                        BATCH #441
-                    </div>
+<!-- Provision Box 02 -->
+<div class="border-r-4 border-b-4 border-black p-0 bg-white">
+<div class="bg-black text-white px-4 py-2 text-sm font-bold tracking-widest uppercase">CAT_02 / FLUID</div>
+<div class="p-6">
+<div class="mb-12">
+<h2 class="text-2xl font-black tracking-tighter mb-1">INDUSTRIAL LUBRICANT</h2>
+<p class="text-sm font-bold text-outline">BATCH: 004-Y-OIL</p>
 </div>
-<div class="p-6 flex-grow">
-<h3 class="font-headline text-2xl font-black mb-2 leading-none uppercase">INDUSTRIAL LUBRICANT</h3>
-<p class="font-body text-xs text-on-surface-variant font-semibold mb-6 uppercase">Grade-A synthetic oil. Required for all heavy machinery maintenance.</p>
 <div class="flex justify-between items-end">
 <div>
-<span class="block text-[10px] font-headline font-bold text-zinc-400">COST</span>
-<span class="font-headline text-xl font-bold">45.00 <span class="text-xs">CREDITS</span></span>
+<div class="text-[0.65rem] font-black uppercase tracking-widest">COST</div>
+<div class="text-2xl font-bold">45.50 CREDITS</div>
 </div>
-<button class="bg-primary text-on-primary px-4 py-2 font-headline font-bold text-sm tracking-widest hover:bg-tertiary-fixed transition-colors">
-                            REQUEST
-                        </button>
+<button class="bg-white border-2 border-black px-6 py-2 text-primary-fixed font-black uppercase tracking-tighter active-press hover:bg-black hover:text-white transition-none">
+                                REQUEST
+                            </button>
 </div>
 </div>
 </div>
-<!-- Provision Card 3 -->
-<div class="bg-surface-container-lowest border-2 border-black flex flex-col group">
-<div class="relative h-64 overflow-hidden border-b-4 border-black">
-<img alt="State Radio" class="w-full h-full object-cover filter grayscale contrast-150 group-hover:scale-105 transition-transform duration-500" data-alt="vintage monolithic radio receiver with large dials and antenna harsh top down lighting black and white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBexywYkvLDch0czxM2NC9N4v_suKWELDmp5gGZUJowiSxe1SvvfBvYfPddeXjcZ6_yUiO6F3iWD23w8BeCK8oQRZg6a3kdJaZ7e3UmKz0JO5WWjkv8RmZUI4XsDdXCsQ0wH1UMCjd-Khdjm4sNLOAMxFF4EeZZF3oGEJVjmBbSsy4HAOKn310szdKl3sxlvpc5xo7B5HNqPv1BtAnhjLbDAODIYDN_tEOZgIDfXJY2M_D0U5WdKkrY_p9_ys_p6kY7APh00T02bdo"/>
-<div class="absolute top-0 left-0 bg-black text-white px-3 py-1 font-headline font-bold text-xs">
-                        COMM-UNIT
-                    </div>
+<!-- Provision Box 03 -->
+<div class="border-r-4 border-b-4 border-black p-0 bg-white">
+<div class="bg-black text-white px-4 py-2 text-sm font-bold tracking-widest uppercase">CAT_03 / POWER</div>
+<div class="p-6">
+<div class="mb-12">
+<h2 class="text-2xl font-black tracking-tighter mb-1">CELL_RECHARGE</h2>
+<p class="text-sm font-bold text-outline">BATCH: 881-A-PWR</p>
 </div>
-<div class="p-6 flex-grow">
-<h3 class="font-headline text-2xl font-black mb-2 leading-none uppercase">STATE RADIO</h3>
-<p class="font-body text-xs text-on-surface-variant font-semibold mb-6 uppercase">Fixed-frequency receiver for all official government broadcasts.</p>
 <div class="flex justify-between items-end">
 <div>
-<span class="block text-[10px] font-headline font-bold text-zinc-400">COST</span>
-<span class="font-headline text-xl font-bold">120.00 <span class="text-xs">CREDITS</span></span>
+<div class="text-[0.65rem] font-black uppercase tracking-widest">COST</div>
+<div class="text-2xl font-bold">120.00 CREDITS</div>
 </div>
-<button class="bg-primary text-on-primary px-4 py-2 font-headline font-bold text-sm tracking-widest hover:bg-tertiary-fixed transition-colors">
-                            REQUEST
-                        </button>
+<button class="bg-white border-2 border-black px-6 py-2 text-primary-fixed font-black uppercase tracking-tighter active-press hover:bg-black hover:text-white transition-none">
+                                REQUEST
+                            </button>
 </div>
 </div>
 </div>
-<!-- Provision Card 4 -->
-<div class="bg-surface-container-lowest border-2 border-black flex flex-col group">
-<div class="relative h-64 overflow-hidden border-b-4 border-black">
-<img alt="Strength Ration" class="w-full h-full object-cover filter grayscale contrast-150 group-hover:scale-105 transition-transform duration-500" data-alt="brutalist concrete block texture resembling compressed food rations stark black and white dramatic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhbAmEsKm6kW-s5xHDQhV1f-7PD-o2NRImf4tCEXwekBEcLM1rr8OZOuFogsGbvwcahW1DAqwRbwRGH-Tftfz6wV4hOE2gWEVqMqa6TgSv4BlvYdyJgQrvjNAtZyUN6SmHt7XyEwgfRnoXYlpBQcLe2g6cVnrNc37uCuyr38SJvb35wkEBG7RtdaV5Defcpp2SwjVpAVFqj-YT6ZjKlTmeLCwZBInY48oa3do43zBMjlgOwLgzbUi6CADnosEoJXvhjNhFENSK6Yc"/>
-<div class="absolute top-0 left-0 bg-black text-white px-3 py-1 font-headline font-bold text-xs">
-                        HEAVY-CAL
-                    </div>
+<!-- Provision Box 04 -->
+<div class="border-r-4 border-b-4 border-black p-0 bg-white">
+<div class="bg-black text-white px-4 py-2 text-sm font-bold tracking-widest uppercase">CAT_01 / STAPLE</div>
+<div class="p-6">
+<div class="mb-12">
+<h2 class="text-2xl font-black tracking-tighter mb-1">SYNTHETIC PROTEIN</h2>
+<p class="text-sm font-bold text-outline">BATCH: 112-D-NUT</p>
 </div>
-<div class="p-6 flex-grow">
-<h3 class="font-headline text-2xl font-black mb-2 leading-none uppercase">STRENGTH RATION</h3>
-<p class="font-body text-xs text-on-surface-variant font-semibold mb-6 uppercase">High-density caloric bar for labor units. Neutral flavor profile.</p>
 <div class="flex justify-between items-end">
 <div>
-<span class="block text-[10px] font-headline font-bold text-zinc-400">COST</span>
-<span class="font-headline text-xl font-bold">5.00 <span class="text-xs">CREDITS</span></span>
+<div class="text-[0.65rem] font-black uppercase tracking-widest">COST</div>
+<div class="text-2xl font-bold">22.00 CREDITS</div>
 </div>
-<button class="bg-primary text-on-primary px-4 py-2 font-headline font-bold text-sm tracking-widest hover:bg-tertiary-fixed transition-colors">
-                            REQUEST
-                        </button>
-</div>
-</div>
-</div>
-</section>
-<!-- Secondary Information Block -->
-<section class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8">
-<div class="col-span-1 md:col-span-2 bg-surface-container-low border-4 border-black p-8 relative overflow-hidden">
-<h2 class="font-headline text-3xl font-black uppercase mb-4">DISTRIBUTION ADVISORY</h2>
-<p class="font-body text-sm font-semibold text-on-surface mb-6 uppercase leading-relaxed">
-                    Citizen note: Provision requests are prioritized based on terminal work output. Failure to meet quotas may result in rationing suspension. Contact your sector administrator for disputes. 
-                </p>
-<div class="flex gap-4">
-<div class="h-2 w-24 bg-tertiary-fixed"></div>
-<div class="h-2 w-12 bg-black"></div>
-<div class="h-2 w-8 bg-zinc-300"></div>
+<button class="bg-white border-2 border-black px-6 py-2 text-primary-fixed font-black uppercase tracking-tighter active-press hover:bg-black hover:text-white transition-none">
+                                REQUEST
+                            </button>
 </div>
 </div>
-<div class="bg-black text-white border-4 border-black p-8 flex flex-col justify-between">
+</div>
+<!-- Provision Box 05 -->
+<div class="border-r-4 border-b-4 border-black p-0 bg-white">
+<div class="bg-black text-white px-4 py-2 text-sm font-bold tracking-widest uppercase">CAT_04 / METAL</div>
+<div class="p-6">
+<div class="mb-12">
+<h2 class="text-2xl font-black tracking-tighter mb-1">STEEL_PLATES_08</h2>
+<p class="text-sm font-bold text-outline">BATCH: 556-H-STR</p>
+</div>
+<div class="flex justify-between items-end">
 <div>
-<h3 class="font-headline text-xl font-black uppercase mb-2">QUOTA REMAINING</h3>
-<div class="text-4xl font-black font-headline text-tertiary-fixed">450.00</div>
-<p class="text-[10px] font-mono mt-2 text-zinc-400">RESET IN: 04D 12H 02M</p>
+<div class="text-[0.65rem] font-black uppercase tracking-widest">COST</div>
+<div class="text-2xl font-bold">88.00 CREDITS</div>
 </div>
-<div class="w-full bg-zinc-800 h-8 mt-6 border-2 border-white relative">
-<div class="absolute inset-0 bg-tertiary-fixed w-3/4"></div>
+<button class="bg-white border-2 border-black px-6 py-2 text-primary-fixed font-black uppercase tracking-tighter active-press hover:bg-black hover:text-white transition-none">
+                                REQUEST
+                            </button>
 </div>
 </div>
-</section>
-<!-- System Logs Table (The "Hard Break") -->
-<section class="mt-12">
-<div class="border-4 border-black overflow-hidden">
-<table class="w-full text-left font-['Space_Grotesk'] text-sm">
-<thead class="bg-black text-white uppercase tracking-widest">
-<tr>
-<th class="p-4 border-r-4 border-white">TRANSACTION_ID</th>
-<th class="p-4 border-r-4 border-white">PROVISION_TYPE</th>
-<th class="p-4 border-r-4 border-white">UNIT_COUNT</th>
-<th class="p-4">STATUS</th>
-</tr>
-</thead>
-<tbody class="divide-y-4 divide-black">
-<tr class="bg-surface hover:bg-zinc-100 transition-none">
-<td class="p-4 font-bold border-r-4 border-black">#TXN-88219</td>
-<td class="p-4 border-r-4 border-black">STANDARD GRAIN</td>
-<td class="p-4 border-r-4 border-black">04 SACKS</td>
-<td class="p-4 text-tertiary-fixed font-black">PENDING</td>
-</tr>
-<tr class="bg-surface-container-low hover:bg-zinc-100 transition-none">
-<td class="p-4 font-bold border-r-4 border-black">#TXN-88102</td>
-<td class="p-4 border-r-4 border-black">STRENGTH RATION</td>
-<td class="p-4 border-r-4 border-black">12 UNITS</td>
-<td class="p-4 font-black">DELIVERED</td>
-</tr>
-<tr class="bg-surface hover:bg-zinc-100 transition-none">
-<td class="p-4 font-bold border-r-4 border-black">#TXN-87994</td>
-<td class="p-4 border-r-4 border-black">INDUSTRIAL LUBRICANT</td>
-<td class="p-4 border-r-4 border-black">02 DRUMS</td>
-<td class="p-4 font-black">DELIVERED</td>
-</tr>
-</tbody>
-</table>
 </div>
-</section>
+<!-- Provision Box 06 -->
+<div class="border-r-4 border-b-4 border-black p-0 bg-white">
+<div class="bg-black text-white px-4 py-2 text-sm font-bold tracking-widest uppercase">CAT_02 / FLUID</div>
+<div class="p-6">
+<div class="mb-12">
+<h2 class="text-2xl font-black tracking-tighter mb-1">DESALINATED_WATER</h2>
+<p class="text-sm font-bold text-outline">BATCH: 001-Q-H2O</p>
+</div>
+<div class="flex justify-between items-end">
+<div>
+<div class="text-[0.65rem] font-black uppercase tracking-widest">COST</div>
+<div class="text-2xl font-bold">05.00 CREDITS</div>
+</div>
+<button class="bg-white border-2 border-black px-6 py-2 text-primary-fixed font-black uppercase tracking-tighter active-press hover:bg-black hover:text-white transition-none">
+                                REQUEST
+                            </button>
+</div>
+</div>
+</div>
+<!-- Provision Box 07 -->
+<div class="border-r-4 border-b-4 border-black p-0 bg-white">
+<div class="bg-black text-white px-4 py-2 text-sm font-bold tracking-widest uppercase">CAT_05 / DATA</div>
+<div class="p-6">
+<div class="mb-12">
+<h2 class="text-2xl font-black tracking-tighter mb-1">ENCRYPTION_KEY</h2>
+<p class="text-sm font-bold text-outline">BATCH: SEC-99-SYS</p>
+</div>
+<div class="flex justify-between items-end">
+<div>
+<div class="text-[0.65rem] font-black uppercase tracking-widest">COST</div>
+<div class="text-2xl font-bold">500.00 CREDITS</div>
+</div>
+<button class="bg-white border-2 border-black px-6 py-2 text-primary-fixed font-black uppercase tracking-tighter active-press hover:bg-black hover:text-white transition-none">
+                                REQUEST
+                            </button>
+</div>
+</div>
+</div>
+<!-- Provision Box 08 -->
+<div class="border-r-4 border-b-4 border-black p-0 bg-white">
+<div class="bg-black text-white px-4 py-2 text-sm font-bold tracking-widest uppercase">CAT_01 / STAPLE</div>
+<div class="p-6">
+<div class="mb-12">
+<h2 class="text-2xl font-black tracking-tighter mb-1">PRESSURIZED_AIR</h2>
+<p class="text-sm font-bold text-outline">BATCH: 009-V-ATM</p>
+</div>
+<div class="flex justify-between items-end">
+<div>
+<div class="text-[0.65rem] font-black uppercase tracking-widest">COST</div>
+<div class="text-2xl font-bold">02.00 CREDITS</div>
+</div>
+<button class="bg-white border-2 border-black px-6 py-2 text-primary-fixed font-black uppercase tracking-tighter active-press hover:bg-black hover:text-white transition-none">
+                                REQUEST
+                            </button>
+</div>
+</div>
+</div>
+<!-- Provision Box 09 -->
+<div class="border-r-4 border-b-4 border-black p-0 bg-white">
+<div class="bg-black text-white px-4 py-2 text-sm font-bold tracking-widest uppercase">CAT_04 / METAL</div>
+<div class="p-6">
+<div class="mb-12">
+<h2 class="text-2xl font-black tracking-tighter mb-1">TITANIUM_WIRE</h2>
+<p class="text-sm font-bold text-outline">BATCH: 443-P-MET</p>
+</div>
+<div class="flex justify-between items-end">
+<div>
+<div class="text-[0.65rem] font-black uppercase tracking-widest">COST</div>
+<div class="text-2xl font-bold">310.00 CREDITS</div>
+</div>
+<button class="bg-white border-2 border-black px-6 py-2 text-primary-fixed font-black uppercase tracking-tighter active-press hover:bg-black hover:text-white transition-none">
+                                REQUEST
+                            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Secondary CTA Section -->
+<div class="mt-16 flex flex-col md:flex-row gap-8">
+<div class="flex-1 border-4 border-black p-8 bg-white brutal-shadow">
+<h3 class="text-xl font-black mb-4 uppercase tracking-tighter">Inventory Sync</h3>
+<p class="text-sm mb-6">Connect your local buffer to the core repository for automatic provision replenishment.</p>
+<button class="w-full bg-black text-white px-6 py-4 font-black uppercase tracking-[0.2em] hover:bg-red-600 transition-none active-press">INITIALIZE_SYNC</button>
+</div>
+<div class="flex-1 border-4 border-black p-8 bg-surface-container-high">
+<h3 class="text-xl font-black mb-4 uppercase tracking-tighter">Batch Reports</h3>
+<p class="text-sm mb-6">Review the quality and radiation levels of the current staple provisioning batches.</p>
+<button class="w-full border-2 border-black text-black px-6 py-4 font-black uppercase tracking-[0.2em] hover:bg-black hover:text-white transition-none active-press">DOWNLOAD_PDF</button>
+</div>
+</div>
 </main>
-<!-- BottomNavBar (Mobile Only) -->
-<nav class="md:hidden fixed bottom-0 w-full bg-stone-50 border-t-4 border-black flex justify-around items-center h-16 z-50">
-<a class="flex flex-col items-center text-black" href="#">
-<span class="material-symbols-outlined">grid_view</span>
-<span class="text-[8px] font-bold">DASHBOARD</span>
-</a>
-<a class="flex flex-col items-center text-red-700" href="#">
-<span class="material-symbols-outlined">inventory_2</span>
-<span class="text-[8px] font-bold underline decoration-2">PROVISIONS</span>
-</a>
-<a class="flex flex-col items-center text-black" href="#">
-<span class="material-symbols-outlined">receipt_long</span>
-<span class="text-[8px] font-bold">LOGS</span>
-</a>
-</nav>
-<!-- Hard Shadow Footer -->
-<footer class="mt-24 border-t-4 border-black bg-stone-100 p-12 text-center md:pl-72">
-<p class="font-headline font-black text-4xl uppercase tracking-tighter mb-4">GLORY TO THE STATE</p>
-<p class="font-body text-xs font-bold uppercase text-zinc-500 tracking-[0.2em]">TERMINAL PROTOCOL 1.1A // SECURE LINE ENABLED</p>
+</div>
+<!-- Footer Meta -->
+<footer class="w-full border-t-4 border-black bg-white p-6 flex flex-col md:flex-row justify-between items-center text-[0.7rem] font-bold uppercase tracking-widest gap-4">
+<div>CORE_SYSTEM_ACCESS_REV_2.4</div>
+<div class="flex gap-8">
+<a class="hover:text-primary-fixed underline decoration-2" href="#">Protocol</a>
+<a class="hover:text-primary-fixed underline decoration-2" href="#">Security</a>
+<a class="hover:text-primary-fixed underline decoration-2" href="#">Encryption</a>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 bg-red-600"></span>
+            ACTIVE_SATELLITE_LINK
+        </div>
 </footer>
 </body></html>

@@ -3,161 +3,158 @@
 <html class="light" lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>STATE TERMINAL - UNIT ACCESS</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700;900&amp;family=Inter:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-      tailwind.config = {
-        darkMode: "class",
-        theme: {
-          extend: {
-            "colors": {
-                    "error": "#ba1a1a",
-                    "tertiary": "#7e0000",
-                    "tertiary-fixed": "#be0f07",
-                    "on-tertiary-fixed-variant": "#ffdad4",
-                    "surface": "#f9f9f9",
-                    "secondary-container": "#d4d4d4",
-                    "on-secondary-fixed-variant": "#3b3b3b",
-                    "primary": "#000000",
-                    "outline-variant": "#c6c6c6",
-                    "inverse-primary": "#ffb4a8",
-                    "on-tertiary-fixed": "#ffffff",
-                    "surface-variant": "#e2e2e2",
-                    "on-background": "#1b1b1b",
-                    "primary-fixed-dim": "#930000",
-                    "outline": "#777777",
-                    "on-surface": "#1b1b1b",
-                    "on-secondary": "#ffffff",
-                    "on-error": "#ffffff",
-                    "surface-container-low": "#f3f3f3",
-                    "on-secondary-container": "#1b1b1b",
-                    "surface-tint": "#be0f07",
-                    "error-container": "#ffdad6",
-                    "primary-fixed": "#be0f07",
-                    "inverse-surface": "#303030",
-                    "on-primary-fixed-variant": "#ffdad4",
-                    "surface-dim": "#dadada",
-                    "on-tertiary-container": "#ffffff",
-                    "on-error-container": "#410002",
-                    "on-primary-fixed": "#ffffff",
-                    "secondary": "#5e5e5e",
-                    "on-secondary-fixed": "#1b1b1b",
-                    "on-primary": "#ffdad4",
-                    "background": "#f9f9f9",
-                    "surface-container": "#eeeeee",
-                    "surface-container-high": "#e8e8e8",
-                    "primary-container": "#7e0000",
-                    "tertiary-fixed-dim": "#930000",
-                    "surface-container-highest": "#e2e2e2",
-                    "secondary-fixed": "#c6c6c6",
-                    "on-primary-container": "#ffffff",
-                    "on-surface-variant": "#474747",
-                    "inverse-on-surface": "#f1f1f1",
-                    "on-tertiary": "#ffdad4",
-                    "tertiary-container": "#df2d1e",
-                    "secondary-fixed-dim": "#ababab",
-                    "surface-bright": "#f9f9f9",
-                    "surface-container-lowest": "#ffffff"
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary": "#ffdad4",
+                        "error-container": "#ffdad6",
+                        "outline": "#777777",
+                        "background": "#f9f9f9",
+                        "inverse-on-surface": "#f1f1f1",
+                        "on-surface-variant": "#474747",
+                        "on-tertiary": "#e2e2e2",
+                        "inverse-primary": "#ffb4a8",
+                        "surface-bright": "#f9f9f9",
+                        "on-secondary-container": "#1b1b1b",
+                        "tertiary-container": "#737575",
+                        "surface-variant": "#e2e2e2",
+                        "tertiary": "#3a3c3c",
+                        "on-tertiary-fixed-variant": "#e2e2e2",
+                        "on-background": "#1b1b1b",
+                        "secondary": "#5e5e5e",
+                        "on-secondary-fixed": "#1b1b1b",
+                        "surface": "#f9f9f9",
+                        "primary-fixed": "#c00100",
+                        "error": "#ba1a1a",
+                        "on-surface": "#1b1b1b",
+                        "tertiary-fixed": "#5d5f5f",
+                        "on-secondary-fixed-variant": "#3b3b3b",
+                        "on-error": "#ffffff",
+                        "surface-tint": "#c00100",
+                        "secondary-fixed-dim": "#ababab",
+                        "on-error-container": "#410002",
+                        "surface-container-low": "#f3f3f3",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed": "#ffffff",
+                        "on-primary-fixed": "#ffffff",
+                        "secondary-fixed": "#c6c6c6",
+                        "secondary-container": "#d4d4d4",
+                        "surface-container-highest": "#e2e2e2",
+                        "primary-container": "#7e0100",
+                        "surface-dim": "#dadada",
+                        "tertiary-fixed-dim": "#454747",
+                        "on-primary-container": "#ffffff",
+                        "surface-container": "#eeeeee",
+                        "on-tertiary-container": "#ffffff",
+                        "primary-fixed-dim": "#930100",
+                        "surface-container-high": "#e8e8e8",
+                        "primary": "#000000",
+                        "inverse-surface": "#303030",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed-variant": "#ffdad4",
+                        "outline-variant": "#c6c6c6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "0px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Space Grotesk"],
+                        "label": ["Space Grotesk"]
+                    }
+                },
             },
-            "borderRadius": {
-                    "DEFAULT": "0rem",
-                    "lg": "0rem",
-                    "xl": "0rem",
-                    "full": "9999px"
-            },
-            "fontFamily": {
-                    "headline": ["Space Grotesk"],
-                    "body": ["Inter"],
-                    "label": ["Space Grotesk"]
-            }
-          }
         }
-      }
     </script>
 <style>
         .material-symbols-outlined {
-            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 48;
         }
-        body { font-family: 'Inter', sans-serif; }
-        h1, h2, h3, button, label { font-family: 'Space Grotesk', sans-serif; }
-        .rugged-shadow {
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            background-color: #f9f9f9;
+        }
+        .brutal-shadow {
             box-shadow: 8px 8px 0px 0px #000000;
+        }
+        .active-press:active {
+            transform: translate(2px, 2px);
+            box-shadow: 4px 4px 0px 0px #000000;
         }
     </style>
 </head>
-<body class="bg-surface text-on-surface min-h-screen flex flex-col">
-<!-- Header Suppression: This is a task-focused Transactional page, so full nav is suppressed per protocol -->
-<header class="fixed top-0 w-full border-b-4 border-black bg-stone-50 z-50 flex justify-between items-center h-16 px-6">
-<div class="text-xl font-black bg-black text-white px-4 py-1 border-4 border-black font-['Space_Grotesk'] uppercase tracking-tighter">
-            STATE TERMINAL
-        </div>
-<div class="flex gap-4">
-<span class="material-symbols-outlined text-black">terminal</span>
-<span class="material-symbols-outlined text-black">settings</span>
-</div>
+<body class="flex items-center justify-center min-h-screen p-6">
+<!-- LOGIN CONTAINER -->
+<main class="w-full max-w-md bg-white border-4 border-primary p-8 brutal-shadow">
+<!-- HEADER -->
+<header class="mb-12">
+<h1 class="text-4xl font-black uppercase tracking-tighter leading-none border-b-4 border-primary pb-4 mb-2">
+                TERMINAL_ACCESS
+            </h1>
+<p class="text-xs font-bold tracking-widest uppercase text-on-surface-variant">
+                STRICT_PROTOCOL_REQUIRED
+            </p>
 </header>
-<main class="flex-grow flex items-center justify-center p-6 mt-16">
-<div class="max-w-md w-full">
-<!-- Center Stark White Box -->
-<div class="bg-surface-container-lowest border-4 border-primary p-8 rugged-shadow">
-<div class="mb-8 border-b-4 border-primary pb-4">
-<h1 class="text-4xl font-black text-tertiary-fixed tracking-tighter uppercase leading-none">
-                        UNIT ACCESS
-                    </h1>
-<p class="text-xs font-bold uppercase tracking-widest text-secondary mt-2">
-                        Authorization Required // Terminal V.04_ALPHA
+<!-- LOGIN FORM -->
+<form class="flex flex-col gap-8">
+<!-- INPUT: CITIZEN_ID -->
+<div class="flex flex-col gap-2">
+<label class="text-xs font-black uppercase tracking-widest text-primary" for="citizen-id">
+                    CITIZEN_ID
+                </label>
+<input class="w-full border-2 border-primary bg-white px-4 py-3 font-bold text-lg focus:ring-0 focus:border-4 outline-none transition-none" id="citizen-id" name="citizen-id" placeholder="ENTER_ID" type="text"/>
+</div>
+<!-- INPUT: CIPHER -->
+<div class="flex flex-col gap-2">
+<label class="text-xs font-black uppercase tracking-widest text-primary" for="cipher">
+                    CIPHER
+                </label>
+<input class="w-full border-2 border-primary bg-white px-4 py-3 font-bold text-lg focus:ring-0 focus:border-4 outline-none transition-none" id="cipher" name="cipher" placeholder="********" type="password"/>
+</div>
+<button 
+    class="w-full bg-primary text-white border-2 border-primary py-5 font-black text-2xl uppercase tracking-tighter active-press transition-none mt-4" 
+    type="button" 
+    onclick="window.location.href='Shop.html';">
+    SUBMIT
+</button>
+
+<a 
+    class="w-full bg-white text-primary border-4 border-primary py-3 font-black text-xl uppercase tracking-tighter active-press transition-none mt-2 text-center block cursor-pointer" 
+    onclick="window.location.href='Regsitration.html';">
+    ENROLL_CITIZEN
+</a>
+<div class="mt-8 flex justify-center">
+<div class="bg-primary-fixed text-white px-4 py-2 border-2 border-primary inline-block">
+<p class="text-[10px] font-black uppercase tracking-tighter text-center">
+                        I WILL SEND KGB TO YOUR HOUSE
                     </p>
 </div>
-<form action="#" class="space-y-8" method="POST">
-<!-- Input: Citizen ID -->
-<div class="relative">
-<label class="absolute -top-3 left-4 bg-surface-container-lowest px-2 text-sm font-bold tracking-widest uppercase" for="citizen-id">
-                            CITIZEN ID
-                        </label>
-<input class="w-full bg-transparent border-4 border-primary p-4 focus:ring-0 focus:border-tertiary outline-none font-bold uppercase tracking-widest" id="citizen-id" name="citizen-id" placeholder="000-000-000" type="text"/>
 </div>
-<!-- Input: Cipher -->
-<div class="relative">
-<label class="absolute -top-3 left-4 bg-surface-container-lowest px-2 text-sm font-bold tracking-widest uppercase" for="cipher">
-                            CIPHER
-                        </label>
-<input class="w-full bg-transparent border-4 border-primary p-4 focus:ring-0 focus:border-tertiary outline-none font-bold uppercase tracking-widest" id="cipher" name="cipher" placeholder="********" type="password"/>
-</div>
-<!-- Massive Red Button -->
-<button class="w-full bg-primary text-on-primary py-6 text-2xl font-black uppercase tracking-tighter border-4 border-primary hover:bg-primary-fixed transition-none active:opacity-80" type="submit">
-                        SUBMIT
-                    </button>
 </form>
-<!-- Supplementary Image Reference -->
-<div class="mt-8">
-<img class="w-full grayscale border-4 border-primary contrast-125" data-alt="Stark industrial surveillance machinery in a brutalist concrete environment, high contrast black and white lighting with subtle red lens flare" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqgAXK-7DT0L9TG9Q4KSFxqJLjcb5DO1bKADo4-t4xQqqHuZUg0NJU_2nernGTBIgIMTUXA0wxRqd_WnI4VhPDkQaHYy2WczNfbu27YBXLjx1HmNbmjpIQ3Q9n4CFYzy0U3Fu46YL6_2OZ5AReFWaoU7j22HnXE7H6tS0ez-ajl4mLn7lMpq9VYf236vin6ffL0AJPOYqHM0fkdGLDxdGmDLfokgoF3AQlj5BZya_AFdns_oC0p0UPnKPN8DzAwNrPVWQWTvxF83g"/>
+<!-- FOOTER METADATA -->
+<footer class="mt-16 flex justify-between items-end border-t-2 border-primary pt-4">
+<div class="flex flex-col">
+<span class="text-[10px] font-bold text-primary uppercase">IP_LOGGING: ACTIVE</span>
+<span class="text-[10px] font-bold text-primary uppercase">LOC: UNDISCLOSED</span>
 </div>
-</div>
-<!-- KGB Warning Box -->
-<div class="mt-8 bg-tertiary-fixed text-on-tertiary-fixed p-4 border-4 border-primary font-bold text-center">
-<div class="flex items-center justify-center gap-2 mb-1">
-<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">warning</span>
-<span class="uppercase tracking-widest text-sm font-black">SECURITY PROTOCOL KGB-99</span>
-</div>
-<p class="text-xs uppercase tracking-tighter opacity-90">
-                    Unauthorized access attempts are monitored and logged. Intellectual property of the State. Disconnect immediately if not authorized.
-                </p>
-</div>
-</div>
-</main>
-<!-- Footer decoration (blueprint style) -->
-<footer class="p-6 flex justify-between items-end opacity-40 pointer-events-none">
-<div class="text-[10px] font-bold uppercase tracking-[0.2em] leading-tight">
-            System: Active<br/>
-            Link: Stable<br/>
-            Grid: Alpha-Nine
-        </div>
-<div class="text-[10px] font-bold uppercase tracking-[0.2em] text-right">
-            [INTERNAL USE ONLY]<br/>
-            © 2024 STATE TERMINAL ENTITY
-        </div>
+<div class="material-symbols-outlined text-4xl" data-icon="terminal">
+                terminal
+            </div>
 </footer>
+</main>
+<!-- ASYMMETRIC DECORATIVE BLOCK (BRUTALIST ACCENT) -->
+<div class="fixed top-0 left-0 w-12 h-screen bg-primary opacity-5 hidden lg:block"></div>
+<div class="fixed bottom-0 right-0 p-8 hidden lg:block">
+<span class="text-[140px] font-black opacity-5 select-none leading-none -mb-12 block">01</span>
+</div>
 </body></html>
